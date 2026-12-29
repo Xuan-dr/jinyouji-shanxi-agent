@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.env.*
+.runtime
+models
+node_modules
+preview
+*.log
+__pycache__

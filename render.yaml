@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: jinyouji-shanxi-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: LOCAL_ASR
+        value: "1"
+      - key: USER_API_ALLOW_PRIVATE
+        value: "0"
+      - key: FORCE_DEMO
+        value: "0"
+      - key: NODE_ENV
+        value: production

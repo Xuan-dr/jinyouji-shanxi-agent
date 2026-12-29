@@ -1,0 +1,8 @@
+.env
+node_modules/
+models/*.zip
+models/vosk-model-*/
+*.log
+.runtime/
+preview/
+__pycache__/
