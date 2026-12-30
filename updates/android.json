@@ -1,0 +1,6 @@
+{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/Xuan-dr/jinyouji-shanxi-agent/releases/latest/download/jinyouji-offline.apk",
+  "notes": "新增 APP 内检查更新；使用安卓原生语音识别并在点击时申请麦克风权限；朗读使用系统原生 TTS。"
+}
